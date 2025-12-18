@@ -1,0 +1,1257 @@
+nohup: ignoring input
+sentence-transformers not available, using mock embeddings
+INFO:     Started server process [31411]
+INFO:     Waiting for application startup.
+2025-12-18 13:39:48,275 - main - INFO - 🚀 Starting TravelSafe AI Enterprise Backend...
+2025-12-18 13:39:48,275 - main - INFO - 📍 Environment: development
+2025-12-18 13:39:48,275 - main - INFO - 📍 Debug: True
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:48488 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48492 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35968 - "GET /api/v1/external/ip/locate HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:35968 - "GET /api/v1/external/ip/locate HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:35984 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35994 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /api/v1/hotline/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37794 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37806 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37808 - "GET /api/v1/emergency/phrases/FR HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/applications.py", line 1139, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 120, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 430, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 316, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/app/api/v1/emergency.py", line 354, in get_emergency_phrases
+    return await emergency_handler.get_emergency_phrases(country_code.upper())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmergencyHandler' object has no attribute 'get_emergency_phrases'. Did you mean: 'get_emergency_numbers'?
+INFO:     127.0.0.1:37810 - "GET /api/v1/emergency/phrases/FR HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/applications.py", line 1139, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 120, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 430, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 316, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/app/api/v1/emergency.py", line 354, in get_emergency_phrases
+    return await emergency_handler.get_emergency_phrases(country_code.upper())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmergencyHandler' object has no attribute 'get_emergency_phrases'. Did you mean: 'get_emergency_numbers'?
+INFO:     127.0.0.1:37814 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37816 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37820 - "GET /api/v1/emergency/phrases/FR HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/applications.py", line 1139, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 120, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 430, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 316, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/app/api/v1/emergency.py", line 354, in get_emergency_phrases
+    return await emergency_handler.get_emergency_phrases(country_code.upper())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmergencyHandler' object has no attribute 'get_emergency_phrases'. Did you mean: 'get_emergency_numbers'?
+INFO:     127.0.0.1:37828 - "GET /api/v1/emergency/phrases/FR HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/applications.py", line 1139, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 120, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 430, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 316, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/app/api/v1/emergency.py", line 354, in get_emergency_phrases
+    return await emergency_handler.get_emergency_phrases(country_code.upper())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmergencyHandler' object has no attribute 'get_emergency_phrases'. Did you mean: 'get_emergency_numbers'?
+INFO:     127.0.0.1:46352 - "GET /api/v1/emergency/phrases/FR HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/applications.py", line 1139, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 120, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 430, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 316, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/app/api/v1/emergency.py", line 354, in get_emergency_phrases
+    return await emergency_handler.get_emergency_phrases(country_code.upper())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmergencyHandler' object has no attribute 'get_emergency_phrases'. Did you mean: 'get_emergency_numbers'?
+INFO:     127.0.0.1:46360 - "GET /api/v1/emergency/phrases/FR HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/applications.py", line 1139, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 120, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 430, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 316, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/app/api/v1/emergency.py", line 354, in get_emergency_phrases
+    return await emergency_handler.get_emergency_phrases(country_code.upper())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmergencyHandler' object has no attribute 'get_emergency_phrases'. Did you mean: 'get_emergency_numbers'?
+INFO:     127.0.0.1:46370 - "GET /api/v1/emergency/phrases/FR HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/applications.py", line 1139, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 120, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 430, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 316, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/app/api/v1/emergency.py", line 354, in get_emergency_phrases
+    return await emergency_handler.get_emergency_phrases(country_code.upper())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmergencyHandler' object has no attribute 'get_emergency_phrases'. Did you mean: 'get_emergency_numbers'?
+INFO:     127.0.0.1:46380 - "GET /api/v1/emergency/phrases/FR HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/applications.py", line 1139, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 120, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 430, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 316, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vision2030/Desktop/travelsafeAI-Hackathon/backend/app/api/v1/emergency.py", line 354, in get_emergency_phrases
+    return await emergency_handler.get_emergency_phrases(country_code.upper())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmergencyHandler' object has no attribute 'get_emergency_phrases'. Did you mean: 'get_emergency_numbers'?
+INFO:     127.0.0.1:46390 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46390 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999345&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000235 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999345&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999345&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000235 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999345&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000235 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000235 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000235 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000235 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56128 - "GET /api/v1/external/geocode/reverse?lat=10.095820800000013&lng=76.32977920000008 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45050 - "GET /api/v1/emergency/contacts?user_id=demo-user HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45062 - "GET /api/v1/emergency/contacts?user_id=demo-user HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57502 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57514 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57524 - "GET /api/v1/emergency/contacts?user_id=demo-user HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57534 - "GET /api/v1/emergency/contacts?user_id=demo-user HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38030 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38036 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38044 - "GET /api/v1/emergency/contacts?user_id=demo-user HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38058 - "GET /api/v1/emergency/contacts?user_id=demo-user HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38064 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38078 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38082 - "GET /api/v1/emergency/contacts?user_id=demo-user HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38092 - "GET /api/v1/emergency/contacts?user_id=demo-user HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56138 - "GET /api/v1/hotline/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46438 - "GET /api/v1/hotline/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46438 - "GET /api/v1/hotline/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56138 - "GET /api/v1/hotline/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46450 - "GET /api/v1/hotline/IN HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.856598807893135&lng=2.3522029137691334 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.8565769810501&lng=2.3522562633062307 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.85654484846043&lng=2.352334802280211 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.856491465566705&lng=2.352465281465129 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.856376443283466&lng=2.352746420000244 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.85622322904845&lng=2.3531209066559313 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.85586302264875&lng=2.3540013196166 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.85526304063873&lng=2.3554677757158515 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=48.854400453693216&lng=2.357576051277988 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=48.85295111679264&lng=2.361118338848314 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=48.85088080596924&lng=2.36617815518116 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=48.846851299547325&lng=2.376025623634746 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=48.839549455361436&lng=2.3938681428296604 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=48.831793074165915&lng=2.4128185033014233 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=48.80921361569099&lng=2.467967853733171 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=48.73651824210896&lng=2.6453546665941303 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=48.618291030048624&lng=2.933298518441916 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=48.40678134230663&lng=3.446755413062192 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=46.29988971097478&lng=8.448953996776027 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=41.51266421917933&lng=19.14333611628831 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=36.159521029471094&lng=30.204383643429196 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=27.455271478883503&lng=46.70395326493724 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.919241925262341&lng=74.98298742928569 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.655044736294442&lng=75.4155027664084 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.45318385784391&lng=75.74571449300788 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.360480437045723&lng=75.89729012522412 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.242883199366503&lng=76.08950418667769 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.200297835438903&lng=76.1590928383423 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.16372586773008&lng=76.21884758303167 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.140076230079359&lng=76.25748495898495 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.125274136238247&lng=76.28166629069187 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.115398395181899&lng=76.2977991018546 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.109286346305922&lng=76.30778337292122 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.105275726028722&lng=76.31433477492851 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.102407746993237&lng=76.31901960702271 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.100532376570271&lng=76.32208299439048 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.099168903102822&lng=76.32431019511557 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.098315281930368&lng=76.3257045597204 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.097636384941637&lng=76.32681351496558 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.097196722029693&lng=76.32753168819795 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.096839904102154&lng=76.32811453646696 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.096610879665263&lng=76.3284886386765 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.096425837028988&lng=76.32879089818857 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.096294482555436&lng=76.32900546019641 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.096190735422624&lng=76.32917492671231 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.09611359328973&lng=76.32930093506025 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.096056974314521&lng=76.32939341969586 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.096009043935922&lng=76.32947171187368 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095973731335903&lng=76.32952939345455 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095947381270207&lng=76.3295724351251 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095923501826363&lng=76.32961144114074 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095906195858376&lng=76.32963970967262 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095891539541356&lng=76.32966365011566 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.09587968975697&lng=76.32968300621144 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.09587076531767&lng=76.3296975838856 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.09586251609629&lng=76.32971105862123 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.09585592822151&lng=76.32972181962077 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095850817988719&lng=76.32973016695792 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095846276680405&lng=76.32973758498224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095842125052116&lng=76.32974436648158 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.09583908984358&lng=76.329749324359 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095836060606828&lng=76.32975427248186 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095833614922228&lng=76.32975826739812 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095831412245445&lng=76.32976186537212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36354 - "GET /api/v1/external/geocode/reverse?lat=10.095829758806602&lng=76.32976456619053 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.09582885116059&lng=76.32976604878979 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095827721594475&lng=76.32976789388545 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095826606000855&lng=76.32976971615767 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095825647367917&lng=76.32977128204163 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095824868624788&lng=76.32977255408366 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095824140323629&lng=76.32977374373104 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095823515203989&lng=76.32977476483597 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095822961824823&lng=76.32977566875616 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095822514614298&lng=76.32977639925434 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095822122952839&lng=76.32977703901588 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095821800942346&lng=76.32977756500554 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095821517126893&lng=76.32977802860546 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095821296867612&lng=76.32977838838906 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095821106031067&lng=76.329778700112 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095820977388954&lng=76.32977891024314 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.09582087815511&lng=76.32977907233715 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095820822100848&lng=76.32977916389927 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095820799983585&lng=76.3297792000269 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36338 - "GET /api/v1/external/geocode/reverse?lat=10.095820800000013&lng=76.32977920000008 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50638 - "GET /api/v1/geofence/zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50638 - "GET /api/v1/geofence/zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50638 - "OPTIONS /api/v1/geofence/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50652 - "POST /api/v1/geofence/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50652 - "POST /api/v1/geofence/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50652 - "POST /api/v1/geofence/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57278 - "POST /api/v1/geofence/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.8565978238623&lng=2.352205318954475 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.85657619107974&lng=2.3522581941646195 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.856544232412034&lng=2.352336308034637 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.8564679833481&lng=2.3525226769748997 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.856358105123746&lng=2.35279124224121 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.85612515413652&lng=2.3533606210244216 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.8555454227932&lng=2.35477758882314 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.854720037041574&lng=2.3567949519199374 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.85343217671695&lng=2.35994260385462 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.851994349486176&lng=2.3634566933719725 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.84969532272558&lng=2.3690753686753396 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.84469135237708&lng=2.3813038624313094 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.837097955350714&lng=2.399857955290372 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.81978779805712&lng=2.442143963777312 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.78691130732008&lng=2.522415903628712 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.71885402779597&lng=2.688419054949577 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.57228036535713&lng=3.0451757467566267 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=48.28253792251817&lng=3.7473712597281974 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=46.11134537624841&lng=8.887073482649726 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=40.46742091922823&lng=21.370319835209557 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=29.348048171587564&lng=43.243298528373316 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=19.34744728731623&lng=60.92760142089401 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=14.44969992679296&lng=69.16239003013482 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=12.211088847882166&lng=72.86238576417111 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=11.297843144647814&lng=74.36250854129821 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.651602391143726&lng=75.42113570852484 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.172557912076627&lng=76.20441757967751 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.122213904973052&lng=76.28666547576472 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.10312458273728&lng=76.31784866266617 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.100667469552846&lng=76.32186232277718 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.099606266995409&lng=76.32359577287002 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.098560456531814&lng=76.32530407473473 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.097862003780605&lng=76.32644497449076 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.097382763278318&lng=76.32722779676533 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.096995137495995&lng=76.32786096880807 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.096716338599208&lng=76.32831637578101 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.096511820027757&lng=76.32865044852906 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.09635754676971&lng=76.32890244746568 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.096238003810896&lng=76.32909771582308 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.096147730877078&lng=76.32924517278695 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.09608387407782&lng=76.32934948010347 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.096032665400912&lng=76.3294331272449 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095991602211058&lng=76.32950020216595 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095958493730478&lng=76.32955428341165 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095932210783715&lng=76.32959721544432 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095913751843952&lng=76.32962736730519 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.09589770249714&lng=76.32965358320098 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.0958852359512&lng=76.32967394674984 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095875134857792&lng=76.32969044643642 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095865756249722&lng=76.32970576597495 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095858187305012&lng=76.32971812950859 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.09585313490723&lng=76.32972638237493 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095847923530414&lng=76.32973489492633 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095843644481661&lng=76.32974188456126 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.09583932047876&lng=76.32974894762674 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095836090034979&lng=76.32975422441223 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095833915842618&lng=76.3297577758583 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.095831953933597&lng=76.32976098054883 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57294 - "GET /api/v1/external/geocode/reverse?lat=10.09583027873596&lng=76.32976371690916 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095829273058612&lng=76.32976535963803 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095828309711493&lng=76.32976693322257 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095827120314652&lng=76.329768876049 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095826103636952&lng=76.32977053674665 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095825212708576&lng=76.32977199203822 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095824484699548&lng=76.32977318120834 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095823816246138&lng=76.32977427309697 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095823229367866&lng=76.32977523173645 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095822733866669&lng=76.32977604111534 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.09582231668169&lng=76.32977672256834 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095821953186459&lng=76.32977731632161 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.09582164636879&lng=76.32977781749446 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095821401331477&lng=76.32977821775194 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095821194651592&lng=76.32977855535432 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095821030993974&lng=76.32977882268176 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095820844042294&lng=76.32977912805893 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095820805568735&lng=76.32977919090376 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57296 - "GET /api/v1/external/geocode/reverse?lat=10.095820800000013&lng=76.32977920000008 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999345&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000235 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999345&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999345&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46084 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000235 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000235 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999288&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.09582079999926&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999117&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999231&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.32977920000201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999217&lng=76.32977920000212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999174&lng=76.32977920000224 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820799999316&lng=76.3297792000019 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46088 - "GET /api/v1/external/geocode/reverse?lat=10.095820800000013&lng=76.32977920000008 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.85659888866698&lng=2.3522027163403436 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.856582219377174&lng=2.352243459701185 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.85656029688499&lng=2.3522970430076384 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.85650683269989&lng=2.3524277209262436 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.856394616947&lng=2.3527019998057312 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.85622428627974&lng=2.3531183225723 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.85577377393804&lng=2.3542194594634793 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.85513773115355&lng=2.3557740507783365 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.8537895495281&lng=2.3590691591608675 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.85178198847265&lng=2.3639757010089397 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.84805509808467&lng=2.373083815780433 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.84302129292092&lng=2.385384812032271 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.831889796222185&lng=2.412582210413234 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.810345073851636&lng=2.4652049072927866 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.764460963586515&lng=2.577200927375884 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.67665753370886&lng=2.791230627469531 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.49520787339989&lng=3.232353492590846 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=48.130531766089206&lng=4.114168206763679 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=46.238403509815896&lng=8.59199448745494 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=41.5870042251554&lng=18.983589743077687 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=35.94793972663878&lng=30.625252058143815 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=27.761570336295335&lng=46.148079669280264 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=23.277365633076343&lng=54.14198553228846 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=17.916569515199853&lng=63.356033041696264 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=13.815307847576378&lng=70.21444340961534 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=12.309501326923396&lng=72.70042870161842 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=11.381595533700278&lng=74.22513941822513 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.88373144007997&lng=75.04114356601906 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.507634441125504&lng=75.65666346685839 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.185271155864172&lng=76.18364567984258 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.132444936477498&lng=76.2699519050567 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.10851817963966&lng=76.30903818980164 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.102836797385677&lng=76.31831875760906 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.100522889431176&lng=76.32209849143396 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=10.099561963051315&lng=76.3236681422245 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=10.098671439286193&lng=76.32512278780246 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=10.098065474497645&lng=76.32611261197599 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.097585273177373&lng=76.32689700420747 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.097184931387147&lng=76.32755094776644 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.09684327627231&lng=76.3281090281605 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.096605867669254&lng=76.32849682556753 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.096434233720345&lng=76.32877718254338 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.09629939847457&lng=76.32899743025064 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.096189165482386&lng=76.32917749114222 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.096118032976094&lng=76.32929368302484 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.096056351681113&lng=76.32939443674036 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.096012677868046&lng=76.32946577600478 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095975627101296&lng=76.32952629680517 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.09594692876648&lng=76.32957317426985 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095925299747094&lng=76.32960850431687 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095907064172309&lng=76.32963829132018 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095892395531806&lng=76.32966225189318 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.09587987823923&lng=76.32968269833395 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.09587092184617&lng=76.32969732820334 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095863073544805&lng=76.32971014805389 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095856496485666&lng=76.32972089138661 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095849856030199&lng=76.32973173827418 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095843800293935&lng=76.32974163004894 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095837554819212&lng=76.32975183175267 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095834846597498&lng=76.32975625551171 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095833116107414&lng=76.32975908218998 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=10.095831824206755&lng=76.32976119245188 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=10.095830213449787&lng=76.32976382355127 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50362 - "GET /api/v1/external/geocode/reverse?lat=10.095827879250578&lng=76.32976763636123 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095827374326234&lng=76.32976846113252 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095826636715614&lng=76.32976966598653 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.09582568993882&lng=76.32977121250406 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095824882539091&lng=76.32977253135527 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095824168417877&lng=76.32977369784032 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.09582352903847&lng=76.32977474223799 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095823000473743&lng=76.32977560562483 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095822542696183&lng=76.32977635338386 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095822127272626&lng=76.32977703195968 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.0958218100821&lng=76.32977755007619 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095821517126822&lng=76.32977802860546 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095821298090016&lng=76.32977838639226 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.09582112027688&lng=76.32977867684212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095820975287026&lng=76.32977891367659 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095820879541037&lng=76.3297790700733 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095820820206328&lng=76.32977916699394 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095820800118517&lng=76.32977919980635 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /api/v1/external/geocode/reverse?lat=10.095820800000013&lng=76.32977920000008 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.85659698272144&lng=2.352207374885438 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.85654766703729&lng=2.352327913072827 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.856521777310235&lng=2.3523911931119983 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.85644215548771&lng=2.3525858056981406 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.856257524474216&lng=2.353037081781167 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.855334871331195&lng=2.35529221044942 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.85378024096107&lng=2.3590919100432757 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.84850855164433&lng=2.3719756608221587 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.84352259426689&lng=2.384159848664126 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.8356130516637&lng=2.403485915766396 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.826883239198395&lng=2.4248126768098928 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.806863401915535&lng=2.4737067220158906 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.76408016669731&lng=2.5781299654333907 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.684750547104954&lng=2.7715187136468558 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.4890711166866&lng=3.2472449427741594 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=48.127485050659885&lng=4.121508940709873 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=43.14299223873661&lng=15.596665808361422 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45950 - "GET /api/v1/external/geocode/reverse?lat=27.112404754755275&lng=47.32436268753952 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45950 - "GET /api/v1/external/geocode/reverse?lat=16.33537344130744&lng=66.01693503290142 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45950 - "GET /api/v1/external/geocode/reverse?lat=11.174036241819437&lng=74.5655009601686 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45950 - "GET /api/v1/external/geocode/reverse?lat=10.601019697518723&lng=75.50390026221964 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.363615570511968&lng=75.89216472946987 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.270661081065114&lng=76.04410737558692 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.212465043216113&lng=76.13921138163778 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.167232382988459&lng=76.21311860305718 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45950 - "GET /api/v1/external/geocode/reverse?lat=10.141334616500643&lng=76.25542915375809 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45950 - "GET /api/v1/external/geocode/reverse?lat=10.131363313405728&lng=76.27171888637588 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45950 - "GET /api/v1/external/geocode/reverse?lat=10.117239565363107&lng=76.29479144106381 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45950 - "GET /api/v1/external/geocode/reverse?lat=10.111622046430881&lng=76.30396793777174 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.107933044173635&lng=76.30999401924123 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.105214055340241&lng=76.31443551418715 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.10251923050214&lng=76.31883749994483 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.100091689622914&lng=76.32280284682622 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.098950634687569&lng=76.32466673038311 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09829215684502&lng=76.32574233380296 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09758213324696&lng=76.32690213317119 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.097225495555875&lng=76.32748468772888 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.096875955624853&lng=76.32805564772991 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.096628712811238&lng=76.3284595089591 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09644852793923&lng=76.32875383353212 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.096312312115373&lng=76.32897633636526 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.096204123732207&lng=76.3291530574827 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.096125048772521&lng=76.32928222302485 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09606330689978&lng=76.32938307569384 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.096014649255167&lng=76.32946255583033 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09597969773111&lng=76.32951964761048 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095949363991977&lng=76.32956919643664 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095926518574643&lng=76.32960651341602 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09590764869354&lng=76.3296373365306 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095891385167505&lng=76.3296639022783 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09588154075766&lng=76.32967998268418 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095869684883866&lng=76.32969934872608 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095863290150916&lng=76.32970979423737 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095856820564293&lng=76.32972036201863 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095851296727588&lng=76.32972938495936 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095846779570692&lng=76.32973676353345 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095842711270905&lng=76.32974340891928 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095839662904524&lng=76.32974838828954 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095836813444748&lng=76.32975304275476 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095833764542363&lng=76.32975802300041 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095832385500017&lng=76.32976027560437 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095830698621782&lng=76.32976303104454 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095829172070822&lng=76.32976552459718 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095827835952875&lng=76.32976770708615 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095826735899365&lng=76.32976950397415 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09582578138182&lng=76.32977106313592 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095824952653714&lng=76.32977241682613 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095824225122527&lng=76.3297736052159 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095823570837581&lng=76.32977467396097 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09582302749979&lng=76.32977556147898 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095822565890927&lng=76.32977631549636 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095822164342977&lng=76.32977697140689 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095821837798226&lng=76.32977750480313 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095821545978623&lng=76.32977798147749 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09582131912481&lng=76.32977835203292 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095821135872498&lng=76.3297786513674 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095820988821046&lng=76.32977889156928 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09582088860806&lng=76.32977905526263 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095820826943452&lng=76.32977915598917 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.09582080077368&lng=76.32977919873633 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45942 - "GET /api/v1/external/geocode/reverse?lat=10.095820800000013&lng=76.32977920000008 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58448 - "GET /api/v1/hotline/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58462 - "GET /api/v1/hotline/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58462 - "GET /api/v1/hotline/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58448 - "GET /api/v1/hotline/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58448 - "GET /api/v1/scams/types HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58448 - "GET /api/v1/scams/list HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58462 - "GET /api/v1/scams/types HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58462 - "GET /api/v1/scams/list HTTP/1.1" 200 OK
+2025-12-18 13:49:20,411 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58462 - "GET /api/v1/scams/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46770 - "GET /api/v1/geofence/zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46770 - "GET /api/v1/geofence/zones HTTP/1.1" 200 OK
+2025-12-18 13:49:42,545 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59368 - "POST /api/v1/simulator/start HTTP/1.1" 200 OK
+2025-12-18 13:49:42,936 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59366 - "POST /api/v1/simulator/start HTTP/1.1" 200 OK
+2025-12-18 13:50:05,246 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59128 - "POST /api/v1/simulator/act HTTP/1.1" 200 OK
+2025-12-18 13:50:23,387 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:41160 - "POST /api/v1/simulator/start HTTP/1.1" 200 OK
+2025-12-18 13:50:29,418 - httpx - INFO - HTTP Request: GET https://api.mapbox.com/geocoding/v5/mapbox.places/London.json?access_token=pk.eyJ1Ijoiam9haTIyMTciLCJhIjoiY21qNWRiaXRoMWswaDNlc2JpcjNybnc3MyJ9.9dyGhdOa5IYavNXrRUr2tw&limit=1&types=place%2Clocality "HTTP/1.1 200 OK"
+2025-12-18 13:50:30,227 - httpx - INFO - HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=51.5073&longitude=-0.127647&current=temperature_2m%2Crelative_humidity_2m%2Cis_day%2Cweather_code%2Cwind_speed_10m&temperature_unit=celsius "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50910 - "GET /api/v1/external/weather?city=London HTTP/1.1" 200 OK
+2025-12-18 13:50:30,349 - httpx - INFO - HTTP Request: GET https://api.mapbox.com/geocoding/v5/mapbox.places/London.json?access_token=pk.eyJ1Ijoiam9haTIyMTciLCJhIjoiY21qNWRiaXRoMWswaDNlc2JpcjNybnc3MyJ9.9dyGhdOa5IYavNXrRUr2tw&limit=1&types=place%2Clocality "HTTP/1.1 200 OK"
+2025-12-18 13:50:31,107 - httpx - INFO - HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=51.5073&longitude=-0.127647&current=temperature_2m%2Crelative_humidity_2m%2Cis_day%2Cweather_code%2Cwind_speed_10m&temperature_unit=celsius "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50910 - "GET /api/v1/external/weather?city=London HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34120 - "GET /api/v1/visa/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34126 - "GET /api/v1/visa/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/hotline/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45154 - "GET /api/v1/hotline/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45154 - "GET /api/v1/hotline/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45140 - "GET /api/v1/hotline/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85659706771142&lng=2.352207167151505 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85657333975945&lng=2.3522651634077647 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85654626924483&lng=2.3523313295778507 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85649953622516&lng=2.3524455550623316 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.856406501089424&lng=2.352672952493549 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85629470024426&lng=2.3529462167047086 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85611009970361&lng=2.3533974169770318 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85564751233122&lng=2.3545280647987283 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.854683793307515&lng=2.356883536127043 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85372367536107&lng=2.3592301608023263 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85215076935191&lng=2.3630744037862996 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.8492870777157&lng=2.370073066563009 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.84366910262966&lng=2.383801843365177 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.83100477897713&lng=2.4147442988123657 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.80605330611451&lng=2.475684791692629 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.75100102326766&lng=2.610035147569306 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.656794768016994&lng=2.8395963599214156 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.45678816242591&lng=3.325553080865916 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.08671617548546&lng=4.2196953008998435 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=44.02250883748701&lng=13.644036051528701 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=33.71449761756777&lng=35.00149381996687 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=16.919005483090274&lng=65.03739744473478 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=13.439102288102475&lng=70.83696895021546 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=11.67090375461133&lng=73.75030839182114 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.72296245034255&lng=75.30435136986785 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.418601986655958&lng=75.80226318798088 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.312786873405173&lng=75.9752544601522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.19859433484649&lng=76.16187633115305 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.164812547375547&lng=76.21707216159552 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.139628088265894&lng=76.25821707895443 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.125202050179254&lng=76.28178405082076 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.11476455113069&lng=76.29883451975002 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.10846112731646&lng=76.30913138588699 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.104991717562356&lng=76.31479870346789 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.102311892567599&lng=76.3191761841158 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.10038311678322&lng=76.32232680708012 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.099240996063926&lng=76.32419243325467 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.09830137773237&lng=76.32572727178058 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.097659272342511&lng=76.32677612920929 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.097173255562168&lng=76.32757001978393 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.0968036368606&lng=76.32817377756578 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.096607117242058&lng=76.32849478444132 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.096426763434266&lng=76.32878938494412 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.096293785049156&lng=76.32900659954316 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.09619284073706&lng=76.32917148777142 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.096115198764991&lng=76.32929831258593 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.096055730952529&lng=76.32939545067347 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.096010729730153&lng=76.32946895820282 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.09597505552172&lng=76.32952723045537 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.095945731226138&lng=76.32957513039923 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85659715250574&lng=2.3522069598957387 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85657737201447&lng=2.3522553077048087 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.856544438241144&lng=2.352335804944005 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.856508299847945&lng=2.3524241349041404 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85640869078813&lng=2.352667600414293 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.85629725545448&lng=2.352939971253363 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.856050974205914&lng=2.3535419310485395 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.8554383518329&lng=2.3550392877357353 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=48.8544564706672&lng=2.3574391395538896 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=48.852286607963805&lng=2.362742413741671 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=48.85041787708673&lng=2.3673095195340466 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=48.84750786503395&lng=2.3744211367612706 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=48.8425525674227&lng=2.386530163045677 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=48.82825539923226&lng=2.4214607628123304 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=48.80289119826858&lng=2.483405634001201 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=48.75100102326766&lng=2.610035147569306 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=48.64112960506921&lng=2.87772751167995 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=48.43073053504355&lng=3.3887242536035274 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=48.00193402859725&lng=4.423632794545938 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=45.86370106547392&lng=9.460252424382361 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=41.3116614546216&lng=19.5743470770758 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=33.10832367339003&lng=36.1693268353132 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=24.99610114765204&lng=51.113017898317366 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=17.963574585546638&lng=63.276578073468954 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=14.29892039772649&lng=69.41270432526358 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=12.397516284343823&lng=72.55553138845096 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=11.110698553762802&lng=74.6693151693139 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.349813172578806&lng=75.91472885596943 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.116199626711108&lng=76.29649024470643 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.108807744056818&lng=76.30856518040923 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.105720205891103&lng=76.31360871514016 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.103281306845943&lng=76.31759265498056 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.101610618531481&lng=76.32032170570346 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.099673830711836&lng=76.3234854092558 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.098720546283005&lng=76.32504257300616 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.098057237156326&lng=76.3261260673977 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.097424439296475&lng=76.32715972052165 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.097107737380824&lng=76.32767704123705 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.0968117480964&lng=76.32816052818475 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.09654392142204&lng=76.32859801222435 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.096408541281889&lng=76.32881915006897 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.09627472792161&lng=76.3290377285523 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.096178389290841&lng=76.32919509358817 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.096106493141093&lng=76.32931253284539 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.096050530748172&lng=76.32940394498041 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.096003626008539&lng=76.32948056182045 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.09597020311432&lng=76.32953515664906 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.095943084613722&lng=76.3295794535237 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.095921739551827&lng=76.32961431973808 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.095903558049429&lng=76.32964401841627 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.09589016394871&lng=76.32966589708508 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.095878634491626&lng=76.32968472994025 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.095868581065645&lng=76.32970115176397 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.095861632170156&lng=76.3297125024751 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.095855300754536&lng=76.32972284456002 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.09584997084012&lng=76.32973155073728 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.095845158810633&lng=76.32973941097259 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.09584194010695&lng=76.32974466858127 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45140 - "GET /api/v1/external/geocode/reverse?lat=10.095835540358763&lng=76.32975512228381 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095833357065175&lng=76.32975868859626 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095831537451602&lng=76.32976166085359 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.09582999268865&lng=76.32976418415478 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095828778659097&lng=76.32976616721771 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095827559973003&lng=76.32976815788686 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095826496520147&lng=76.32976989498957 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095825552648648&lng=76.32977143676135 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095824722425434&lng=76.32977279289366 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095824053134564&lng=76.3297738861504 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095823419724994&lng=76.32977492079658 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095822917796426&lng=76.32977574067445 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095822454354902&lng=76.32977649768543 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095822080229624&lng=76.32977710880232 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095821761310546&lng=76.32977762974235 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095821478695811&lng=76.32977809138083 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095821262140163&lng=76.32977844511481 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095821087575956&lng=76.32977873025766 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.09582096227878&lng=76.32977893492489 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095820867091533&lng=76.32977909040915 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095820816255753&lng=76.32977917344704 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45154 - "GET /api/v1/external/geocode/reverse?lat=10.095820800000013&lng=76.32977920000008 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51294 - "POST /api/v1/auth/refresh HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58402 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58402 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.8566&lng=2.3522 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.85659896925347&lng=2.3522025193694844 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.856571648211826&lng=2.352269297915768 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.856531664816345&lng=2.352367025932722 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.85646876429547&lng=2.352520768174827 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.85631694391677&lng=2.3528918486524617 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.856021943385656&lng=2.3536128878860154 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.85552942849753&lng=2.3548166815293143 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.85487951170734&lng=2.35640517518209 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.85351569284211&lng=2.3597384850338585 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.85037382126296&lng=2.367417188201898 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.84317380302437&lng=2.3850121446914727 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.824566106673444&lng=2.4304727622638893 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.80375402367602&lng=2.48129894234944 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.773474615483906&lng=2.5552080770153225 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.699188537013356&lng=2.73634466003989 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.54074720774088&lng=3.1217914098856454 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=48.163230234550696&lng=4.035357320526373 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=38.11299905071917&lng=26.26330321705916 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=13.628058446392302&lng=70.5244179199558 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.325777191817693&lng=75.95402045000594 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.195548784354045&lng=76.16685267500452 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.167043007121023&lng=76.21342800886441 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.146904346575411&lng=76.24632988022381 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.119272839370637&lng=76.29146994722964 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.106442720622496&lng=76.31242848204192 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.102033529250278&lng=76.31963088710268 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.10012587887232&lng=76.32274699947448 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.098810217237613&lng=76.32489609817844 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.098102969187963&lng=76.32605136564825 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.097427262274707&lng=76.32715510929029 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.096946841855342&lng=76.32793985785554 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.096686438853965&lng=76.32836521580907 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.096512899359183&lng=76.32864868548586 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.096404084816186&lng=76.32882642951927 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.096222663853169&lng=76.32912277298874 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.096159329705912&lng=76.32922622659999 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.096085292021556&lng=76.32934716395403 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.09603349180307&lng=76.32943177735308 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.095990536104537&lng=76.3295019436041 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.095945731226138&lng=76.32957513039923 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.095910437471957&lng=76.32963278118473 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.095896189048375&lng=76.3296560553523 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.095877360404444&lng=76.32968681110515 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.095868829454929&lng=76.32970074603122 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.09586150769104&lng=76.32971270580606 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095857700699568&lng=76.32971892435683 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.09585275151008&lng=76.32972700863706 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095848056889992&lng=76.32973467708939 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095842332519808&lng=76.32974402759237 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095837996180734&lng=76.32975111080839 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095834982743327&lng=76.32975603312366 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095833405794465&lng=76.3297586089991 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095831727838146&lng=76.32976134986575 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095830084097557&lng=76.32976403484236 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095828762625715&lng=76.32976619340752 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095827594833338&lng=76.32976810094408 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095825657983056&lng=76.32977126470223 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095824506247553&lng=76.32977314601067 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095823768187145&lng=76.32977435159933 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095823320032338&lng=76.32977508364002 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095822607615816&lng=76.32977624734053 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095821481609136&lng=76.32977808662213 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55708 - "GET /api/v1/external/geocode/reverse?lat=10.095821282329027&lng=76.3297784121371 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.09582115591266&lng=76.32977861863264 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.09582099541636&lng=76.3297788807962 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.095820894087453&lng=76.32977904631241 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.095820843699812&lng=76.32977912861838 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.095820803030989&lng=76.32977919504901 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55714 - "GET /api/v1/external/geocode/reverse?lat=10.095820800000013&lng=76.32977920000008 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45914 - "GET /api/v1/ai/trip-analysis?destinations=paris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41968 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41980 - "GET /api/v1/emergency/numbers/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37492 - "GET /api/v1/hotline/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37494 - "GET /api/v1/hotline/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37494 - "GET /api/v1/hotline/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37492 - "GET /api/v1/hotline/US HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37504 - "GET /api/v1/hotline/DE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37504 - "GET /api/v1/hotline/IN HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40544 - "GET /api/v1/scams/types HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40548 - "GET /api/v1/scams/list HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40544 - "GET /api/v1/scams/types HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40548 - "GET /api/v1/scams/list HTTP/1.1" 200 OK
+2025-12-18 13:54:17,991 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49144 - "GET /api/v1/scams/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56592 - "GET /api/v1/geofence/zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56592 - "GET /api/v1/geofence/zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56592 - "OPTIONS /api/v1/geofence/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56596 - "POST /api/v1/geofence/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56596 - "POST /api/v1/geofence/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47970 - "POST /api/v1/geofence/check HTTP/1.1" 200 OK
+2025-12-18 13:54:43,388 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:47956 - "POST /api/v1/ai/chat?user_id=demo-user HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37278 - "WebSocket /api/v1/guardian/ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:59742 - "WebSocket /api/v1/guardian/ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+2025-12-18 13:55:23,599 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+🛡️ Guardian Agent Activated
+🛡️ Guardian Agent Activated
+INFO:     127.0.0.1:37100 - "POST /api/v1/simulator/start HTTP/1.1" 200 OK
+2025-12-18 13:55:23,635 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:37110 - "POST /api/v1/simulator/start HTTP/1.1" 200 OK
+2025-12-18 13:55:44,406 - httpx - INFO - HTTP Request: GET https://api.mapbox.com/geocoding/v5/mapbox.places/London.json?access_token=pk.eyJ1Ijoiam9haTIyMTciLCJhIjoiY21qNWRiaXRoMWswaDNlc2JpcjNybnc3MyJ9.9dyGhdOa5IYavNXrRUr2tw&limit=1&types=place%2Clocality "HTTP/1.1 200 OK"
+2025-12-18 13:55:45,097 - httpx - INFO - HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=51.5073&longitude=-0.127647&current=temperature_2m%2Crelative_humidity_2m%2Cis_day%2Cweather_code%2Cwind_speed_10m&temperature_unit=celsius "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60740 - "GET /api/v1/external/weather?city=London HTTP/1.1" 200 OK
+2025-12-18 13:55:45,280 - httpx - INFO - HTTP Request: GET https://api.mapbox.com/geocoding/v5/mapbox.places/London.json?access_token=pk.eyJ1Ijoiam9haTIyMTciLCJhIjoiY21qNWRiaXRoMWswaDNlc2JpcjNybnc3MyJ9.9dyGhdOa5IYavNXrRUr2tw&limit=1&types=place%2Clocality "HTTP/1.1 200 OK"
+2025-12-18 13:55:45,983 - httpx - INFO - HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=51.5073&longitude=-0.127647&current=temperature_2m%2Crelative_humidity_2m%2Cis_day%2Cweather_code%2Cwind_speed_10m&temperature_unit=celsius "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60740 - "GET /api/v1/external/weather?city=London HTTP/1.1" 200 OK
+2025-12-18 13:55:49,326 - httpx - INFO - HTTP Request: GET https://v6.exchangerate-api.com/v6/2c0ae8a445c6a8e92861f092/pair/USD/EUR/100.0 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60740 - "GET /api/v1/external/currency/convert?amount=100&from=USD&to=EUR HTTP/1.1" 200 OK
+2025-12-18 13:55:54,650 - httpx - INFO - HTTP Request: GET http://api.aviationstack.com/v1/flights?access_key=ae6672c678cecd07b3e770f5812244fb&flight_iata=AA123&limit=1 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60740 - "GET /api/v1/external/flights/status?flight=AA123 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59888 - "GET /api/v1/visa/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59894 - "GET /api/v1/visa/countries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34882 - "GET /api/v1/visa/check?destination=TH&nationality=IN HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43876 - "GET /api/v1/visa/embassies?country_for=US&country_in=IN HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37436 - "GET /api/v1/visa/digital-nomad HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37438 - "GET /api/v1/visa/digital-nomad HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39516 - "POST /api/v1/auth/refresh HTTP/1.1" 404 Not Found

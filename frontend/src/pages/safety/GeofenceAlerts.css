@@ -1,0 +1,304 @@
+.geofence-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a 0%, #064e3b 50%, #14532d 100%);
+    color: white;
+    padding: 20px;
+}
+
+.geofence-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.geofence-header h1 {
+    font-size: 1.4rem;
+    margin: 0;
+    background: linear-gradient(90deg, #fff, #4ade80);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.geofence-header p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.back-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 10px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+/* Location Status */
+.location-status {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+.location-status.active {
+    background: linear-gradient(135deg, rgba(34, 197, 94, 0.1), rgba(22, 163, 74, 0.05));
+    border-color: rgba(34, 197, 94, 0.4);
+}
+
+.status-indicator {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.status-indicator .pulse {
+    animation: pulse-anim 1.5s infinite;
+    color: #4ade80;
+}
+
+@keyframes pulse-anim {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.2);
+        opacity: 0.7;
+    }
+}
+
+.status-text {
+    flex: 1;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.track-btn {
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+}
+
+.track-btn.start {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+}
+
+.track-btn.stop {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+}
+
+.spin {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Alerts Section */
+.alerts-section {
+    margin-bottom: 25px;
+}
+
+.alerts-section h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #fca5a5;
+}
+
+.alert-card {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background: rgba(239, 68, 68, 0.1);
+    border: 2px solid rgba(239, 68, 68, 0.4);
+    border-radius: 16px;
+    margin-bottom: 15px;
+    animation: alert-pulse 2s infinite;
+}
+
+.alert-card.inside {
+    background: rgba(239, 68, 68, 0.2);
+    animation: alert-flash 0.5s infinite;
+}
+
+.alert-card.approaching {
+    background: rgba(245, 158, 11, 0.1);
+    border-color: rgba(245, 158, 11, 0.4);
+    animation: none;
+}
+
+@keyframes alert-pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4);
+    }
+
+    50% {
+        box-shadow: 0 0 20px 5px rgba(239, 68, 68, 0.2);
+    }
+}
+
+@keyframes alert-flash {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+}
+
+.alert-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.alert-content {
+    flex: 1;
+}
+
+.alert-status {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #fca5a5;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.alert-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.alert-desc {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0 0 10px;
+}
+
+.alert-distance {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Safe Status */
+.safe-status {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, rgba(34, 197, 94, 0.1), rgba(22, 163, 74, 0.05));
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    border-radius: 24px;
+    margin-bottom: 25px;
+}
+
+.safe-status svg {
+    color: #4ade80;
+    margin-bottom: 15px;
+}
+
+.safe-status h3 {
+    font-size: 1.5rem;
+    margin: 0 0 10px;
+    color: #4ade80;
+}
+
+.safe-status p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Zones Section */
+.zones-section h3 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.zones-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.zone-card {
+    display: flex;
+    gap: 15px;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+}
+
+.zone-severity {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    height: fit-content;
+}
+
+.zone-info {
+    flex: 1;
+}
+
+.zone-name {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.zone-desc {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0 0 8px;
+}
+
+.zone-meta {
+    display: flex;
+    gap: 15px;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.4);
+}

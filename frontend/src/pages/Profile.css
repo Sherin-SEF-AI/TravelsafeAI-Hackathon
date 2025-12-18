@@ -1,0 +1,336 @@
+/**
+ * Premium Profile Page Styles
+ */
+
+.profile-page {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    padding-bottom: 120px;
+    gap: 20px;
+    background: linear-gradient(180deg, #fdf4ff 0%, #ffffff 30%, #f0fdfa 100%);
+    min-height: 100%;
+}
+
+/* Profile Header */
+.profile-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 24px;
+    background: linear-gradient(135deg, #0d9488 0%, #0891b2 50%, #7c3aed 100%);
+    border-radius: 28px;
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(13, 148, 136, 0.3);
+}
+
+.profile-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 60%);
+    animation: shimmer 15s linear infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.profile-avatar {
+    position: relative;
+    width: 88px;
+    height: 88px;
+    margin-bottom: 16px;
+    z-index: 1;
+}
+
+.avatar-text {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: 3px solid rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    font-size: 2.25rem;
+    font-weight: 700;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.edit-avatar-btn {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border: none;
+    border-radius: 50%;
+    color: #0d9488;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s;
+}
+
+.edit-avatar-btn:hover {
+    transform: scale(1.1);
+}
+
+.profile-info {
+    z-index: 1;
+}
+
+.profile-info h1 {
+    margin: 0 0 6px;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.profile-info .email {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    opacity: 0.9;
+    margin: 0;
+}
+
+.profile-stats {
+    display: flex;
+    gap: 32px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    z-index: 1;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    opacity: 0.8;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Quick Info Card */
+.quick-info-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: var(--shadow-glass);
+}
+
+.info-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-row svg {
+    color: #0d9488;
+    opacity: 0.7;
+}
+
+.info-row .label {
+    flex: 1;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.info-row .value {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* Menu Sections */
+.menu-section {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow-glass);
+}
+
+.section-title {
+    margin: 0;
+    padding: 14px 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.menu-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 20px;
+    border-bottom: 1px solid #f1f5f9;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.menu-item:hover {
+    background: linear-gradient(90deg, #f0fdfa 0%, transparent 100%);
+}
+
+.menu-item:active {
+    background: #f0fdfa;
+}
+
+.menu-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    transition: transform 0.2s;
+}
+
+.menu-item:hover .menu-icon {
+    transform: scale(1.05);
+}
+
+.menu-label {
+    flex: 1;
+    font-weight: 500;
+    color: #1e293b;
+}
+
+.menu-arrow {
+    color: #94a3b8;
+}
+
+/* Toggle Switch */
+.toggle {
+    width: 52px;
+    height: 30px;
+    background: linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 100%);
+    border-radius: 15px;
+    padding: 3px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.toggle.active {
+    background: linear-gradient(135deg, #0d9488 0%, #0891b2 100%);
+}
+
+.toggle-knob {
+    width: 24px;
+    height: 24px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.toggle.active .toggle-knob {
+    transform: translateX(22px);
+}
+
+/* Logout Button */
+.logout-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px;
+    background: transparent;
+    border: 2px solid #ef4444;
+    border-radius: 20px;
+    color: #ef4444;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.logout-btn:hover {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 4px 20px rgba(239, 68, 68, 0.3);
+}
+
+/* App Version */
+.app-version {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #94a3b8;
+    margin: 16px 0;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .profile-header {
+        padding: 24px 20px;
+    }
+
+    .profile-stats {
+        gap: 24px;
+    }
+
+    .avatar-text {
+        font-size: 1.75rem;
+    }
+
+    .profile-avatar {
+        width: 72px;
+        height: 72px;
+    }
+
+    .stat-value {
+        font-size: 1.25rem;
+    }
+}

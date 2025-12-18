@@ -1,0 +1,464 @@
+/**
+ * Emergency Pages - Professional Light Theme
+ */
+
+/* Emergency Contacts Page */
+.emergency-contacts-page,
+.checkin-page,
+.phrases-page {
+    min-height: 100vh;
+    background: var(--bg-secondary);
+    padding: var(--space-5);
+    padding-bottom: 100px;
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-5);
+}
+
+.page-header h1 {
+    font-size: var(--text-h1);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.add-button,
+.settings-button {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-gradient);
+    border: none;
+    border-radius: var(--radius-lg);
+    color: var(--white);
+    cursor: pointer;
+    box-shadow: var(--shadow-primary);
+    transition: all var(--transition-base);
+}
+
+.add-button:hover,
+.settings-button:hover {
+    box-shadow: var(--shadow-primary-hover);
+    transform: translateY(-1px);
+}
+
+/* Empty State */
+.empty-state,
+.loading-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-12) var(--space-5);
+    text-align: center;
+}
+
+.empty-state svg {
+    color: var(--primary-light);
+    margin-bottom: var(--space-4);
+    opacity: 0.5;
+}
+
+.empty-state h3 {
+    font-size: var(--text-h2);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin: 0 0 var(--space-2);
+}
+
+.empty-state p {
+    font-size: var(--text-body);
+    color: var(--text-tertiary);
+    margin: 0 0 var(--space-6);
+    max-width: 280px;
+}
+
+.add-first-button,
+.setup-button {
+    padding: var(--space-4) var(--space-8);
+    background: var(--primary-gradient);
+    border: none;
+    border-radius: var(--radius-lg);
+    color: var(--white);
+    font-size: 15px;
+    font-weight: var(--font-semibold);
+    cursor: pointer;
+    box-shadow: var(--shadow-primary);
+    transition: all var(--transition-base);
+}
+
+.add-first-button:hover,
+.setup-button:hover {
+    box-shadow: var(--shadow-primary-hover);
+    transform: translateY(-1px);
+}
+
+/* Contacts List */
+.contacts-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.contact-card {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    padding: var(--space-4);
+    position: relative;
+    transition: all var(--transition-fast);
+}
+
+.contact-card:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.contact-priority {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    color: var(--secondary-amber);
+    font-size: var(--text-caption);
+    font-weight: var(--font-medium);
+    margin-bottom: var(--space-2);
+}
+
+.contact-info h3 {
+    font-size: var(--text-body-lg);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin: 0 0 var(--space-1);
+}
+
+.contact-info .relationship {
+    font-size: var(--text-body-sm);
+    color: var(--text-tertiary);
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    margin: var(--space-3) 0;
+}
+
+.contact-phone,
+.contact-email {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    color: var(--text-tertiary);
+    text-decoration: none;
+    font-size: var(--text-body-sm);
+    transition: color var(--transition-fast);
+}
+
+.contact-phone:hover,
+.contact-email:hover {
+    color: var(--primary);
+}
+
+.contact-features {
+    display: flex;
+    gap: var(--space-2);
+    margin-bottom: var(--space-3);
+}
+
+.contact-actions {
+    display: flex;
+    gap: var(--space-2);
+    position: absolute;
+    top: var(--space-4);
+    right: var(--space-4);
+}
+
+.edit-btn,
+.delete-btn {
+    background: var(--bg-tertiary);
+    border: none;
+    border-radius: var(--radius-md);
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.edit-btn {
+    color: var(--primary);
+}
+
+.edit-btn:hover {
+    background: rgba(13, 148, 136, 0.15);
+}
+
+.delete-btn {
+    color: var(--high-risk-red);
+}
+
+.delete-btn:hover {
+    background: rgba(239, 68, 68, 0.15);
+}
+
+/* Check-In Page */
+.checkin-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.countdown-display {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-8);
+    text-align: center;
+    width: 100%;
+    margin-bottom: var(--space-6);
+    box-shadow: var(--shadow-sm);
+}
+
+.countdown-display.overdue {
+    background: rgba(239, 68, 68, 0.05);
+    border-color: var(--high-risk-red);
+}
+
+.countdown-label {
+    font-size: var(--text-body-sm);
+    color: var(--text-tertiary);
+    margin-bottom: var(--space-2);
+}
+
+.countdown-display.overdue .countdown-label {
+    color: var(--high-risk-red);
+    font-weight: var(--font-medium);
+}
+
+.countdown-time {
+    font-size: var(--text-display-lg);
+    font-weight: var(--font-bold);
+    color: var(--text-primary);
+    font-family: ui-monospace, monospace;
+}
+
+.overdue-warning {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    color: var(--high-risk-red);
+    margin-top: var(--space-3);
+    font-size: var(--text-body-sm);
+    font-weight: var(--font-medium);
+}
+
+.checkin-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: var(--safe-gradient);
+    border: none;
+    color: var(--white);
+    cursor: pointer;
+    box-shadow: 0 8px 32px rgba(16, 185, 129, 0.35);
+    transition: all var(--transition-base);
+    margin-bottom: var(--space-6);
+}
+
+.checkin-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 40px rgba(16, 185, 129, 0.45);
+}
+
+.checkin-button.urgent {
+    background: var(--danger-gradient);
+    box-shadow: 0 8px 32px rgba(239, 68, 68, 0.35);
+    animation: pulse 1s infinite;
+}
+
+.checkin-button span {
+    font-size: var(--text-h1);
+    font-weight: var(--font-bold);
+}
+
+.schedule-info {
+    width: 100%;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    padding: var(--space-4);
+    margin-bottom: var(--space-5);
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--space-2) 0;
+    border-bottom: 1px solid var(--border-color);
+    font-size: var(--text-body-sm);
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item .label {
+    color: var(--text-tertiary);
+}
+
+.info-item .value {
+    color: var(--text-primary);
+    font-weight: var(--font-medium);
+}
+
+.info-item .value.active {
+    color: var(--safe-green);
+}
+
+.info-item .value.paused {
+    color: var(--secondary-amber);
+}
+
+.toggle-pause-button {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-6);
+    background: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    color: var(--text-tertiary);
+    font-size: var(--text-body-sm);
+    font-weight: var(--font-medium);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.toggle-pause-button:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+/* Phrases Page */
+.language-selector {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-5);
+}
+
+.language-selector svg {
+    color: var(--text-tertiary);
+}
+
+.language-selector select {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: var(--text-primary);
+    font-family: var(--font-family);
+    font-size: var(--text-body);
+    cursor: pointer;
+}
+
+.language-selector select:focus {
+    outline: none;
+}
+
+.phrases-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.phrase-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    padding: var(--space-4);
+    transition: all var(--transition-fast);
+}
+
+.phrase-card:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.phrase-content {
+    flex: 1;
+}
+
+.phrase-english {
+    font-size: var(--text-body-sm);
+    color: var(--text-tertiary);
+    margin-bottom: var(--space-1);
+}
+
+.phrase-local {
+    font-size: var(--text-body-lg);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    margin-bottom: var(--space-1);
+}
+
+.phrase-phonetic {
+    font-size: var(--text-body-sm);
+    font-style: italic;
+    color: var(--primary);
+}
+
+.speak-button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(13, 148, 136, 0.1);
+    border: none;
+    color: var(--primary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+}
+
+.speak-button:hover {
+    background: rgba(13, 148, 136, 0.2);
+}
+
+.speak-button.speaking {
+    background: var(--primary-gradient);
+    color: var(--white);
+    box-shadow: var(--shadow-primary);
+}
+
+.offline-notice {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-4);
+    color: var(--safe-green);
+    font-size: var(--text-body-sm);
+    font-weight: var(--font-medium);
+    margin-top: var(--space-5);
+}

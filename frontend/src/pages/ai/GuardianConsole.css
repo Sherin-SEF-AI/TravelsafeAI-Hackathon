@@ -1,0 +1,193 @@
+.guardian-page {
+    height: 100vh;
+    background-color: #000;
+    color: #0f0;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+}
+
+.guardian-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(0deg,
+            rgba(0, 255, 0, 0.03) 0px,
+            rgba(0, 255, 0, 0.03) 1px,
+            transparent 1px,
+            transparent 2px);
+    pointer-events: none;
+    z-index: 10;
+}
+
+.guardian-header {
+    padding: 20px;
+    border-bottom: 1px solid #0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.guardian-status {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.status-active {
+    color: #0f0;
+    animation: blink 1s infinite;
+}
+
+.status-standby {
+    color: #f59e0b;
+}
+
+.guardian-content {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.term-panel {
+    border: 1px solid #0f0;
+    padding: 20px;
+    background: rgba(0, 20, 0, 0.8);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.panel-title {
+    border-bottom: 1px solid #0f0;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    font-weight: bold;
+}
+
+.log-feed {
+    flex: 1;
+    overflow-y: auto;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.log-entry {
+    margin-bottom: 4px;
+}
+
+.log-timestamp {
+    color: #008000;
+    margin-right: 10px;
+}
+
+.log-SCAN {
+    color: #888;
+}
+
+.log-LOG {
+    color: #0f0;
+}
+
+.log-ALERT {
+    color: #f00;
+    font-weight: bold;
+    text-shadow: 0 0 5px #f00;
+}
+
+.log-REASONING {
+    color: #0ff;
+    font-style: italic;
+}
+
+.threat-monitor {
+    border: 1px solid #f00;
+    padding: 20px;
+    background: rgba(20, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.threat-visualizer {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 2px solid #333;
+    position: relative;
+    margin-bottom: 20px;
+    background: repeating-radial-gradient(#000 0,
+            #000 10px,
+            #111 10px,
+            #111 20px);
+}
+
+.radar-sweep {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, transparent 0deg, rgba(0, 255, 0, 0.5) 350deg, white 360deg);
+    animation: radarSpin 2s linear infinite;
+    opacity: 0.5;
+}
+
+.threat-alert-box {
+    margin-top: 20px;
+    border: 2px solid #f00;
+    padding: 10px;
+    background: rgba(255, 0, 0, 0.1);
+    animation: criticalFlash 0.5s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+@keyframes radarSpin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes criticalFlash {
+
+    0%,
+    100% {
+        border-color: #f00;
+    }
+
+    50% {
+        border-color: #fff;
+    }
+}
+
+.back-btn {
+    background: #000;
+    border: 1px solid #0f0;
+    color: #0f0;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.back-btn:hover {
+    background: #0f0;
+    color: #000;
+}

@@ -1,0 +1,379 @@
+/**
+ * Safety Sentinel - Vision Agent Styles
+ * Cyberpunk / High-Tech aesthetic
+ */
+
+.sentinel-page {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+    color: white;
+    overflow-y: auto;
+}
+
+.sentinel-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.agent-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(16, 185, 129, 0.2);
+    border: 1px solid #10b981;
+    color: #10b981;
+    padding: 4px 12px;
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.2);
+}
+
+.sentinel-header h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 0;
+    background: linear-gradient(135deg, #ffffff 0%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.sentinel-header p {
+    color: #64748b;
+    margin: 4px 0 0;
+}
+
+.sentinel-viewport {
+    flex: 1;
+    min-height: 400px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.sentinel-emptystate {
+    text-align: center;
+    padding: 20px;
+    z-index: 2;
+}
+
+.scan-grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.hero-icon {
+    color: #3b82f6;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 20px rgba(59, 130, 246, 0.5));
+}
+
+.action-buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+/* Camera View */
+.camera-view {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background: black;
+}
+
+.camera-view video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.camera-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.scan-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #10b981;
+    box-shadow: 0 0 10px #10b981;
+    animation: scan 2s linear infinite;
+}
+
+@keyframes scan {
+    0% {
+        top: 0;
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        top: 100%;
+        opacity: 0;
+    }
+}
+
+.corner {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border: 2px solid #10b981;
+    opacity: 0.8;
+}
+
+.tl {
+    top: 20px;
+    left: 20px;
+    border-right: none;
+    border-bottom: none;
+}
+
+.tr {
+    top: 20px;
+    right: 20px;
+    border-left: none;
+    border-bottom: none;
+}
+
+.bl {
+    bottom: 20px;
+    left: 20px;
+    border-right: none;
+    border-top: none;
+}
+
+.br {
+    bottom: 20px;
+    right: 20px;
+    border-left: none;
+    border-top: none;
+}
+
+.capture-btn {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: 4px solid white;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.inner-circle {
+    width: 56px;
+    height: 56px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.1s;
+}
+
+.capture-btn:active .inner-circle {
+    transform: scale(0.9);
+}
+
+/* Image Preview & Analysis */
+.image-preview {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background: black;
+}
+
+.image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.scanning-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(16, 185, 129, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.radar-sweep {
+    width: 100%;
+    height: 100%;
+    background: conic-gradient(from 0deg, transparent 0deg, rgba(16, 185, 129, 0.2) 300deg, transparent 360deg);
+    animation: radar 2s linear infinite;
+    position: absolute;
+}
+
+@keyframes radar {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.scan-text {
+    background: black;
+    color: #10b981;
+    padding: 8px 16px;
+    font-family: monospace;
+    font-weight: bold;
+    border: 1px solid #10b981;
+    z-index: 10;
+}
+
+/* Control Panel */
+.control-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+}
+
+.btn-text {
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    padding: 8px;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* Analysis Result */
+.analysis-result {
+    margin-top: 24px;
+    display: grid;
+    gap: 24px;
+    animation: slideUp 0.4s ease-out;
+}
+
+.score-ring {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 8px solid;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.score-ring.risk-low {
+    border-color: #22c55e;
+    color: #22c55e;
+}
+
+.score-ring.risk-medium {
+    border-color: #f59e0b;
+    color: #f59e0b;
+}
+
+.score-ring.risk-high {
+    border-color: #ef4444;
+    color: #ef4444;
+}
+
+.score-value {
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+.score-label {
+    font-size: 0.6rem;
+    letter-spacing: 1px;
+}
+
+.result-details {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 24px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.risk-badge {
+    text-align: center;
+    padding: 8px;
+    border-radius: 8px;
+    margin: 0 0 16px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.recommendation {
+    display: flex;
+    gap: 12px;
+    padding: 16px;
+    background: rgba(59, 130, 246, 0.1);
+    border-left: 4px solid #3b82f6;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.observations-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+}
+
+.observations-list li {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 8px;
+}
+
+.full-width {
+    width: 100%;
+    margin-top: 24px;
+}
+
+@media (max-width: 480px) {
+    .sentinel-page {
+        padding: 0;
+        height: auto;
+    }
+
+    .sentinel-viewport {
+        border-radius: 0;
+        margin-bottom: 0;
+    }
+}
